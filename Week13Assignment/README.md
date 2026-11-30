@@ -30,4 +30,8 @@ Neither is clearly better. I would pick DESeq2 if finding more genes matters mos
 I get the same results with the same seed. With a different seed, the data change slightly.
 
 ## FP and FN examples
+#### FN: gene_04412 
+(changed, true log2FC +0.91, so about 1.9-fold up; normalized counts 2218, 3264, 1526 vs 2238, 1802, 3014): the three control replicates differ by more than 2-fold among themselves, and the treated mean equals the control mean, so the data look unchanged (estimated log2FC 0.08, FDR 0.98). The method decided correctly for the data it saw; with only 3 replicates, this draw cannot be told apart from no change.
 
+#### FP: gene_04878
+(unchanged; counts 49, 114, 142 vs 22, 20, 34): by chance the controls came out high and the treated low, which looks like a 3-fold decrease (FDR 0.007 in edgeR, 0.004 in DESeq2). With 4,500 unchanged genes tested, some will look changed by chance, and FDR < 0.05 only promises that about 5% of the calls are wrong.
