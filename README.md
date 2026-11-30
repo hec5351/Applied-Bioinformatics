@@ -34,3 +34,5 @@ I will be using this repository for my BMMB852 (Applied Bioinformatics) course d
 [Week 11](https://github.com/hec5351/Applied-Bioinformatics/tree/main/Week11Assignmnet)
 
 [Week 12](https://github.com/hec5351/Applied-Bioinformatics/tree/main/Week12Assignment)
+
+[Week 13](https://github.com/hec5351/Applied-Bioinformatics/tree/main/Week13Assignment)
