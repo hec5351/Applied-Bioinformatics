@@ -1,0 +1,15 @@
+Status	bam/Ctrl_N61311.bam	bam/Ctrl_N052611.bam	bam/Ctrl_N080611.bam	bam/Ctrl_N061011.bam	bam/Dex_N61311.bam	bam/Dex_N052611.bam	bam/Dex_N080611.bam	bam/Dex_N061011.bam
+Assigned	118790	106169	117809	112958	112090	101089	110916	108497
+Unassigned_Unmapped	2976	2877	3171	3560	3019	3252	3314	3578
+Unassigned_Read_Type	0	0	0	0	0	0	0	0
+Unassigned_Singleton	0	0	0	0	0	0	0	0
+Unassigned_MappingQuality	0	0	0	0	0	0	0	0
+Unassigned_Chimera	0	0	0	0	0	0	0	0
+Unassigned_FragmentLength	0	0	0	0	0	0	0	0
+Unassigned_Duplicate	0	0	0	0	0	0	0	0
+Unassigned_MultiMapping	17932	15520	16812	16117	18224	14418	15416	16575
+Unassigned_Secondary	0	0	0	0	0	0	0	0
+Unassigned_NonSplit	0	0	0	0	0	0	0	0
+Unassigned_NoFeatures	7592	7329	8130	7843	7027	6018	6733	6175
+Unassigned_Overlapping_Length	0	0	0	0	0	0	0	0
+Unassigned_Ambiguity	21566	19868	20951	19726	21122	18226	21013	19063
